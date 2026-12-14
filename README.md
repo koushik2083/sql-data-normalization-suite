@@ -8,6 +8,7 @@ A relational database design, analytical reporting, and PL/SQL automation suite 
 - **`03_plsql_procedures_triggers.sql`**: Implements `trg_audit_employee_salary` for automatic compliance logging and `sp_apply_department_raise` for validated, transactional batch updates.
 
 ## ▶️ How to Run (Oracle SQL*Plus / SQL Developer)
+
 ```sql
 @01_schema_and_constraints.sql
 @02_analytical_queries.sql
